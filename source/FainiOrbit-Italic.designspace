@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="400"/>
+    <axis tag="wdth" name="Width" minimum="85" maximum="115" default="100"/>
+  </axes>
+  <sources>
+    <source filename="../masters/italic/RivenDisplayLab-Light-85.ttf" name="Light85" familyname="Faini Orbit" stylename="Light Italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Light-100.ttf" name="Light100" familyname="Faini Orbit" stylename="Light Italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Light-115.ttf" name="Light115" familyname="Faini Orbit" stylename="Light Italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Regular-85.ttf" name="Regular85" familyname="Faini Orbit" stylename="Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Regular-100.ttf" name="Regular100" familyname="Faini Orbit" stylename="Italic">
+      <lib copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Regular-115.ttf" name="Regular115" familyname="Faini Orbit" stylename="Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Bold-85.ttf" name="Bold85" familyname="Faini Orbit" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Bold-100.ttf" name="Bold100" familyname="Faini Orbit" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="../masters/italic/RivenDisplayLab-Bold-115.ttf" name="Bold115" familyname="Faini Orbit" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Condensed Light Italic" familyname="Faini Orbit" stylename="Condensed Light Italic" postscriptfontname="FainiOrbit-CondensedLightItalic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </instance>
+    <instance name="Condensed Italic" familyname="Faini Orbit" stylename="Condensed Italic" postscriptfontname="FainiOrbit-CondensedItalic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </instance>
+    <instance name="Condensed Medium Italic" familyname="Faini Orbit" stylename="Condensed Medium Italic" postscriptfontname="FainiOrbit-CondensedMediumItalic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </instance>
+    <instance name="Condensed SemiBold Italic" familyname="Faini Orbit" stylename="Condensed SemiBold Italic" postscriptfontname="FainiOrbit-CondensedSemiBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </instance>
+    <instance name="Condensed Bold Italic" familyname="Faini Orbit" stylename="Condensed Bold Italic" postscriptfontname="FainiOrbit-CondensedBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="85"/>
+      </location>
+    </instance>
+    <instance name="Light Italic" familyname="Faini Orbit" stylename="Light Italic" postscriptfontname="FainiOrbit-LightItalic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Italic" familyname="Faini Orbit" stylename="Italic" postscriptfontname="FainiOrbit-Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Medium Italic" familyname="Faini Orbit" stylename="Medium Italic" postscriptfontname="FainiOrbit-MediumItalic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="SemiBold Italic" familyname="Faini Orbit" stylename="SemiBold Italic" postscriptfontname="FainiOrbit-SemiBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Bold Italic" familyname="Faini Orbit" stylename="Bold Italic" postscriptfontname="FainiOrbit-BoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Expanded Light Italic" familyname="Faini Orbit" stylename="Expanded Light Italic" postscriptfontname="FainiOrbit-ExpandedLightItalic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </instance>
+    <instance name="Expanded Italic" familyname="Faini Orbit" stylename="Expanded Italic" postscriptfontname="FainiOrbit-ExpandedItalic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </instance>
+    <instance name="Expanded Medium Italic" familyname="Faini Orbit" stylename="Expanded Medium Italic" postscriptfontname="FainiOrbit-ExpandedMediumItalic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </instance>
+    <instance name="Expanded SemiBold Italic" familyname="Faini Orbit" stylename="Expanded SemiBold Italic" postscriptfontname="FainiOrbit-ExpandedSemiBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </instance>
+    <instance name="Expanded Bold Italic" familyname="Faini Orbit" stylename="Expanded Bold Italic" postscriptfontname="FainiOrbit-ExpandedBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="115"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

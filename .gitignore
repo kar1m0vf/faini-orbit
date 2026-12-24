@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+unoptimized/
+masters/upright/
+masters/italic/
+qa/rebuild.log
+qa/optimized-size.json

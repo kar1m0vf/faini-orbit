@@ -1,0 +1,25 @@
+Faini Orbit
+Copyright 2026 Kamil Kerimov (FAINI Tech).
+
+2026-12-24 | 1.000 | First public release
+- Adopt SIL Open Font License 1.1 for the standalone font project.
+- Set font version and license identification; enable installable embedding.
+- Keep the tested 0.9 shapes, metrics, layout and variation data unchanged.
+
+2026-12-24 | 0.900 | Optical refinement
+- Correct diaeresis, tilde and stacked tone-mark spacing.
+- Inspect font behavior in actual Windows/macOS rendering environments and Figma.
+- Produce a vector type specimen. Retain unhinted outlines after comparison tests.
+
+2026-12-24 | 0.800 | Italic and UI development
+- Add designed italic forms, Serbian localization and Readable IDs.
+- Retain two variable axes and separate Office/static alternatives.
+
+2026-12-24 | 0.700 and earlier | Family development
+- Develop Riven Display lettering into a multi-weight, multi-width standalone family.
+- Extend Latin, Cyrillic and Georgian coverage, add technical symbols, accents,
+  currency signs and numeric features; refine optical kerning and packaging.
+
+Development: Kamil Kerimov / FAINI Tech, with AI-assisted design, engineering,
+and verification. Dependencies and neutral specimen annotations retain their
+respective licenses.

@@ -1,0 +1,11 @@
+fonttools[woff]>=4.55
+shapely>=2.0
+numpy>=1.24
+scipy>=1.10
+uharfbuzz>=0.40
+Pillow>=10
+
+freetype-py>=2.4
+fontbakery>=1.1
+
+reportlab>=4

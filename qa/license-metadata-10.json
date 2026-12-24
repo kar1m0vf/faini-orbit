@@ -1,0 +1,136 @@
+{
+  "OFL_canonical_body": true,
+  "copyright_line": "Copyright 2026 Kamil Kerimov (FAINI Tech).",
+  "checks": {
+    "FainiOrbit-Italic-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "FainiOrbit-Italic-VF.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "FainiOrbit-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "FainiOrbit-VF.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-Medium.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-Italic.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-SemiBold.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-SemiBoldItalic.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-Light.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-Bold.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-LightItalic.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-BoldItalic.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-MediumItalic.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "static/FainiOrbit-Regular.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "office/FainiOrbit-Italic-Weight-VF.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "office/FainiOrbit-Weight-VF.ttf": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Italic-Regular-full.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Regular-full.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Italic-Cyrillic-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Weight-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Cyrillic-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Italic-Georgian-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Georgian-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Italic-Latin-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Italic-Weight-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    },
+    "web/FainiOrbit-Latin-VF.woff2": {
+      "OFL_name_record": true,
+      "OFL_URL": true,
+      "installable_embedding": true
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "fonts": 26,
+  "results": {
+    "FainiOrbit-Italic-VF.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "FainiOrbit-Italic-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "FainiOrbit-VF.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "FainiOrbit-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "office/FainiOrbit-Italic-Weight-VF.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "office/FainiOrbit-Weight-VF.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-Bold.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-BoldItalic.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-Italic.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-Light.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-LightItalic.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-Medium.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-MediumItalic.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-Regular.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-SemiBold.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "static/FainiOrbit-SemiBoldItalic.ttf": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Cyrillic-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Georgian-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Italic-Cyrillic-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Italic-Georgian-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Italic-Latin-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Italic-Regular-full.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Italic-Weight-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Latin-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Regular-full.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    },
+    "web/FainiOrbit-Weight-VF.woff2": {
+      "identical_except_head_timestamp_and_checksum": true,
+      "head_differences": [
+        "checkSumAdjustment",
+        "modified"
+      ]
+    }
+  }
+}

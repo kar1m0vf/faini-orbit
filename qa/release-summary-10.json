@@ -1,0 +1,61 @@
+{
+  "version": "1.000",
+  "scope": "Public 1.0 release",
+  "metadata_updates": [
+    "Version revision",
+    "Copyright, license description and URL",
+    "Variant-aware unique identifiers",
+    "Installable embedding permission"
+  ],
+  "exact_unchanged_data": "All 26 binaries have identical table bytes except head (version and checksum adjustment only), name (copyright/metadata), OS/2 (embedding permission only).",
+  "historical_09_QA": {
+    "private_preview": "0.9",
+    "canonical_font_hinting": "unhinted; default unchanged after measured experiment",
+    "coverage_per_face": 840,
+    "geometric_checks": 281970,
+    "spacing_pairs": 2683648,
+    "spacing_collisions": 0,
+    "language_acceptance_checks": 630,
+    "technical_substitution_cases": 4576,
+    "technical_ink_spacing_checks": 31360,
+    "fontbakery": {
+      "paired_full": {
+        "pass": 193,
+        "warn": 0,
+        "fail": 0
+      },
+      "paired_office": {
+        "pass": 193,
+        "warn": 0,
+        "fail": 0
+      },
+      "ten_statics": {
+        "pass": 745,
+        "warn": 10,
+        "fail": 0,
+        "note": "Each warns about deliberately three-contour peso."
+      }
+    },
+    "native_runner_status": "Both native OS jobs completed successfully.",
+    "local_compatibility": "Chromium 158, LibreOfficeDev 26.8, Inkscape 1.4; Linux Firefox not verified, native Windows Firefox passed.",
+    "not_verified": [
+      "native Microsoft Word",
+      "physical iPhone Safari"
+    ],
+    "native_firefox": "Firefox 162.0, Windows Server 2025: PASS; both WOFF2 faces and language-dependent features verified, all 16 SHA-256 matched.",
+    "figma": "0.9: 30 named instances, both axes and editable multilingual text verified."
+  },
+  "historical_qa_note": "0.9 application tests not rerun against 1.0; final metadata parity confirmed.",
+  "licensing_checks": "OFL body and all 26 embedded license fields verified; personal copyright is valid for OFL but not the Google Fonts submission-format convention. Google Fonts profile could not load the optional glyphsets dependency; separate targeted license functions used instead.",
+  "namecheck": "External fontdata service unavailable; no trademark clearance asserted.",
+  "universal_10_full_variable_pair": {
+    "pass": 195,
+    "warn": 0,
+    "fail": 0,
+    "error": 0,
+    "skip": 39,
+    "info": 6,
+    "excluded": "fontdata_namecheck (external service unavailable)"
+  },
+  "browser_lab_10": "The local Chromium executable was unavailable in this environment; interactive tester not certified for this update. The actual font binary rendering tables and prior 0.9 app QA are preserved."
+}

@@ -1,0 +1,340 @@
+{
+  "FainiOrbit-Italic-VF.ttf": {
+    "sha256": "d94e0307c5d981afacbe7ccbb76f63682acb39e0d3c4f56cd302ba7e94cdf8be",
+    "bytes": 1004788,
+    "old_sha256": "c9a4d482f76e615cd476bc8d1e02e80b97ac90e0b5a6b6810240a6092be7b84e",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "FainiOrbit-Italic-VF.woff2": {
+    "sha256": "8f6a030d8011cdb1144b5ad30a4c8c573f4d76ad64386f863224e75efcaff182",
+    "bytes": 388412,
+    "old_sha256": "7ec51905e1d55aa571e46724697e1c92026bb22a61b36d61303c69bd17d55585",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "FainiOrbit-VF.ttf": {
+    "sha256": "4e497cac7a088ab0d0b02ca62c31198845ee4150067eb971c1f2e0faf7d9a167",
+    "bytes": 985428,
+    "old_sha256": "e07f9ea471a8525b611dd163faea86e7e0818f5ce28596758035b23e41a4679b",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "FainiOrbit-VF.woff2": {
+    "sha256": "e3a86f8deca12ec949866df09fff56d14345ed1ad3562fa35f0de01d81553aa7",
+    "bytes": 373040,
+    "old_sha256": "90c8d1a4483375d53035752c6f6166413edab07d9bc70a9ede178f9d8cf8e219",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "office/FainiOrbit-Italic-Weight-VF.ttf": {
+    "sha256": "4b4755bfd4e90cff19069de5fe2bc0906f2de8fbe71222438a44a8fa88e0262a",
+    "bytes": 530224,
+    "old_sha256": "f1d3eb49560f56a0bb2af04c06179fa86a2aa81eda87c6f191d95a67285d6ab1",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "office/FainiOrbit-Weight-VF.ttf": {
+    "sha256": "8dd9e5642168cddae5ce9a9281823b9b02854f54865068941f100aac84bfd215",
+    "bytes": 524228,
+    "old_sha256": "fe93859456a83b16bf1e7a650a7bdccbd413349e8710bacadc5cdd25bb5c3e76",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-Bold.ttf": {
+    "sha256": "dce1859235bea9b97a2e591c1c82ffe8fa7f82519596fede81895b1b4c1b8dbc",
+    "bytes": 231112,
+    "old_sha256": "a1408f07361c4ee1bdff8d51ee3fb580fb6d7f4982b9da8439d90e66e142e720",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-BoldItalic.ttf": {
+    "sha256": "6e3c0c7916545087b10877572430615c711b01daac863fdd7e6309565a1d343e",
+    "bytes": 238608,
+    "old_sha256": "236d1c5a6a3204971cc2282d96295b83046c7ca5126d34c987b564b178b411d3",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-Italic.ttf": {
+    "sha256": "29a3237b05782deb0a3c5a53268d31794d7a6edae807e2d8eae462acc572e5c6",
+    "bytes": 224104,
+    "old_sha256": "c90131fca24403fe1377afd9d3b13ed68ac9a0f535c28a362a8b0e815fab0809",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-Light.ttf": {
+    "sha256": "1f53995e75efb9298efe933518cd02f5aa9d2abe36705c99d3af1368d816ff8a",
+    "bytes": 219932,
+    "old_sha256": "bead0ac0141938d67eedc9d21e7d8653883cf2ebcf6c20b2352273cfe76f4a39",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-LightItalic.ttf": {
+    "sha256": "c07a6aa1715f28add1b284d6400b23471f353da0a88bb1246606aea10bee8a9b",
+    "bytes": 227312,
+    "old_sha256": "3433df9c5a7305582107348bf344f292ce4d83cb6e44d8f6eea014f030353097",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-Medium.ttf": {
+    "sha256": "67cb2434ba416f788c0fe1116ad95da6d34fdbfc402f2556290f8ae5ae752908",
+    "bytes": 247040,
+    "old_sha256": "2b75a629061b17519dae405a846b5cb6b40020893e953ba0e246d5f835533a6b",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-MediumItalic.ttf": {
+    "sha256": "56e3a4326b2ff61cb4444442cd98ecd4bab3d5e40f12f61937b8e56df7a626ec",
+    "bytes": 254428,
+    "old_sha256": "63341ce6ced2451de205eb11544ceab99c4992b8cdf9462f927b40e40618c7ac",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-Regular.ttf": {
+    "sha256": "f7ee71422cf452c5abd583e797eed5cb420211a69c66fd806cd9da3545244c81",
+    "bytes": 216300,
+    "old_sha256": "e2cd225a4258583e359c758ee0d346d4e89f98e9bc2f74302ca4f93bbb2a14b4",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-SemiBold.ttf": {
+    "sha256": "17ae73c183afc81c7a3239e750a5a3dc072f83646bac901b5a8dc4e3c911a0d8",
+    "bytes": 248136,
+    "old_sha256": "2fcb1eacb7fa143e92dbb226fc8db1e1c005b1a152f4d73a546ecffea44348b2",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "static/FainiOrbit-SemiBoldItalic.ttf": {
+    "sha256": "c49b2724df098a1e73cbcd0d255ae3b4ccc8b0acc79a6cc8c955a43b3f9e9457",
+    "bytes": 255348,
+    "old_sha256": "5d53cd4fce3da2c9d7ab4ecc1788c51a57a57a999fd6941ef545ddf4094a30de",
+    "changed_tables": [
+      "head",
+      "OS/2",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "web/FainiOrbit-Cyrillic-VF.woff2": {
+    "sha256": "ee747428addad2021db7bfdd9d63edc5a3eef14127b634649773059adac0ed9d",
+    "bytes": 202296,
+    "old_sha256": "bffdde5acc7e9081d13a84f41741d1dbd2db2eec322481e5538ec39fa6ec626a",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 619,
+    "codepoints": 422
+  },
+  "web/FainiOrbit-Georgian-VF.woff2": {
+    "sha256": "7bcc29eef8e372a0c986cb128e634bfaf1e703f29965b942bbbe8d9533c71f1d",
+    "bytes": 81704,
+    "old_sha256": "632fc7fe71c4bb060a1c89155711c5ddbab1aad1ea87535ee92709d783341f6e",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 356,
+    "codepoints": 316
+  },
+  "web/FainiOrbit-Italic-Cyrillic-VF.woff2": {
+    "sha256": "7dadb85749777ee6cfc87240811ccb82e06db1d7b8c9c76a465b68cc68cf86ee",
+    "bytes": 211016,
+    "old_sha256": "90a1b25bc877ebb485de32e51060c8913abdd4277087afaedcb873dc983a633e",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 623,
+    "codepoints": 422
+  },
+  "web/FainiOrbit-Italic-Georgian-VF.woff2": {
+    "sha256": "275fc7f6b71575499c57b904d432e461db280b9b6d7c37a8569b21c5ee83cc1c",
+    "bytes": 87004,
+    "old_sha256": "bd8de1501fd63162da943cec0c32a87edb2b32725ec7cbdbc3e2e1b635e67615",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 358,
+    "codepoints": 316
+  },
+  "web/FainiOrbit-Italic-Latin-VF.woff2": {
+    "sha256": "56f312342e2458360fdf3d390679661a3d771166f4cd3f47c6f1e3cc735ec726",
+    "bytes": 214328,
+    "old_sha256": "1998cde26163f6df9498b3623799296325b7e1cc77a6c8c77e8fd53bc92a83cf",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 879,
+    "codepoints": 602
+  },
+  "web/FainiOrbit-Italic-Regular-full.woff2": {
+    "sha256": "07deb2fa26ceb6887692d816b7935e69021bfb1245b093696c8351d2b520919f",
+    "bytes": 64872,
+    "old_sha256": "f005c4677d428ea33f619d755be61d64b6cfbe0403bdb243dc4fa6092290071e",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "web/FainiOrbit-Italic-Weight-VF.woff2": {
+    "sha256": "159174e24b6c26df46159530ae1d9ae17048c86b95d997f81611a16fdd3c501e",
+    "bytes": 170412,
+    "old_sha256": "795e3304b4a6f769e3d5ba135007ee51a9b18bc1d9908983fea4d8225fff865e",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1212,
+    "codepoints": 840
+  },
+  "web/FainiOrbit-Latin-VF.woff2": {
+    "sha256": "b44cd9043b96cac4cb907a6906adf62d7580ef4fd64b118e4933d5f4ad62aecf",
+    "bytes": 204588,
+    "old_sha256": "72948a5a3a513e4774c4a077299cb80b7acdda5739b96732dc813e6ff253b381",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 873,
+    "codepoints": 602
+  },
+  "web/FainiOrbit-Regular-full.woff2": {
+    "sha256": "5cb0a27ed85b9d3943ad265f9fa2450bc3524c670f8c35ba9826bd699b5b3433",
+    "bytes": 61592,
+    "old_sha256": "d6c543fe24e5c42d3f639acdbd84c8c3d6f1fe816a2412a29e62fd9104fefbe5",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 12,
+    "glyphs": 1198,
+    "codepoints": 840
+  },
+  "web/FainiOrbit-Weight-VF.woff2": {
+    "sha256": "9c1b81173f1dd1e5cca96d1ec4eb347e96c4cf6cf04ac7d82b874a36f423e137",
+    "bytes": 160176,
+    "old_sha256": "83eb3744460a35797d980b60c517dd1d6c3a5df18fb7a3829b6deaefde72dacf",
+    "changed_tables": [
+      "OS/2",
+      "head",
+      "name"
+    ],
+    "unchanged_tables": 16,
+    "glyphs": 1198,
+    "codepoints": 840
+  }
+}
